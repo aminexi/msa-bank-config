@@ -1,1 +1,0 @@
-# msa-bank-config
